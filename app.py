@@ -14,7 +14,7 @@ from sklearn.metrics import silhouette_score
 from sklearn.preprocessing import StandardScaler
 
 st.set_page_config(
-    page_title="Energy Home Analytics",
+    page_title="ANÁLISIS DEL CONSUMO ENERGÉTICO EN LOS HOGARES",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="expanded",
